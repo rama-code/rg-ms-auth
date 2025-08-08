@@ -1,0 +1,79 @@
+## Build results
+bin/
+obj/
+out/
+[Dd]ebug*/
+[Rr]elease*/
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vscode/
+
+## Rider
+.idea/
+
+## VS Code
+.vscode/
+*.code-workspace
+
+## Mac/Linux files
+.DS_Store
+*.swp
+*~
+
+## ASP.NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Paket/NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+*.psmdcp
+packages/
+.nuget/
+*.dll
+*.exe
+*.app
+
+## Publish
+publish/
+wwwroot/dist/
+wwwroot/node_modules/
+
+## Logs
+*.log
+logs/
+*.tlog
+
+## Test results
+TestResults/
+*.coverage
+*.coveragexml
+*.vspx
+*.vsp
+
+## dotenv files
+.env
+.env.*
+
+## EF Core tools
+Migrations/
+
+## Others
+*.db
+*.sqlite
+*.bak
+*.orig
+
+# Ignore secrets if used
+secrets.json
+
+## Local settings (optional)
+appsettings.Local.json
+appsettings.Development.json
+.vs/
